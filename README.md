@@ -78,10 +78,7 @@ MIT [License](LICENSE/)
 
 ## 🙌 Credits 
 
-| Sources |
-|--------|
-| Python Scripts were given from Giannoulas Giannis | 
-| https://chatgpt.com |
+Available on [credits.txt](credits.txt/) 
 
 ---
 
